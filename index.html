@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional academic services for Bachelor's, Master's, and PhD students. Expert assistance with projects, thesis writing, and research papers.">
+    <meta name="keywords" content="academic services, thesis writing, research papers, project assistance, dissertation help">
+    <meta name="author" content="AcademicPro Services">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>AcademicPro Services - Projects, Thesis & Research Papers</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preload" href="styles.css" as="style">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader-wrapper" id="loader">
+        <div class="loader">
+            <div class="loader-inner">
+                <i class="fas fa-graduation-cap"></i>
+            </div>
+            <p>Loading...</p>
+        </div>
+    </div>
+    
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2><i class="fas fa-graduation-cap"></i> AcademicPro Services</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#packages" class="nav-link">Packages</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li class="theme-toggle-container">
+                        <button class="theme-toggle" id="themeToggle" title="Toggle Dark Mode" aria-label="Toggle Dark Mode">
+                            <i class="fas fa-moon" id="themeIcon"></i>
+                        </button>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Expert Academic Services</h1>
+            <p>Professional assistance for Bachelor's, Master's, and PhD students</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn btn-primary">Our Services</a>
+                <a href="#contact" class="btn btn-secondary">Get Started</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <!-- Bachelor's Services -->
+                <div class="service-card">
+                    <div class="card-header bachelors">
+                        <i class="fas fa-user-graduate"></i>
+                        <h3>Bachelor's Level</h3>
+                    </div>
+                    <div class="card-content">
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> Final Year Projects</li>
+                            <li><i class="fas fa-check"></i> Research Projects</li>
+                            <li><i class="fas fa-check"></i> Thesis Writing</li>
+                            <li><i class="fas fa-check"></i> Literature Review</li>
+                            <li><i class="fas fa-check"></i> Data Analysis</li>
+                            <li><i class="fas fa-check"></i> Project Documentation</li>
+                            <li><i class="fas fa-check"></i> Plagiarism Check Reports</li>
+                        </ul>
+                        <div class="card-footer">
+                            <button class="btn btn-outline" onclick="contactService('Bachelor')">Contact for Bachelor's</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Master's Services -->
+                <div class="service-card">
+                    <div class="card-header masters">
+                        <i class="fas fa-user-tie"></i>
+                        <h3>Master's Level</h3>
+                    </div>
+                    <div class="card-content">
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> Master's Thesis</li>
+                            <li><i class="fas fa-check"></i> Research Methodology</li>
+                            <li><i class="fas fa-check"></i> Advanced Projects</li>
+                            <li><i class="fas fa-check"></i> Statistical Analysis</li>
+                            <li><i class="fas fa-check"></i> Research Papers</li>
+                            <li><i class="fas fa-check"></i> Dissertation Writing</li>
+                            <li><i class="fas fa-check"></i> Plagiarism Check Reports</li>
+                        </ul>
+                        <div class="card-footer">
+                            <button class="btn btn-outline" onclick="contactService('Master')">Contact for Master's</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PhD Services -->
+                <div class="service-card">
+                    <div class="card-header phd">
+                        <i class="fas fa-brain"></i>
+                        <h3>PhD Level</h3>
+                    </div>
+                    <div class="card-content">
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> PhD Dissertation</li>
+                            <li><i class="fas fa-check"></i> Research Proposals</li>
+                            <li><i class="fas fa-check"></i> Journal Publications</li>
+                            <li><i class="fas fa-check"></i> Conference Papers</li>
+                            <li><i class="fas fa-check"></i> Advanced Research</li>
+                            <li><i class="fas fa-check"></i> Comprehensive Reviews</li>
+                            <li><i class="fas fa-check"></i> Plagiarism Check Reports</li>
+                        </ul>
+                        <div class="card-footer">
+                            <button class="btn btn-outline" onclick="contactService('PhD')">Contact for PhD</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages">
+        <div class="container">
+            <h2 class="section-title">Service Packages</h2>
+            <div class="packages-grid">
+                <!-- Individual Services -->
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Individual Services</h3>
+                        <p>Choose specific services as needed</p>
+                    </div>
+                    <div class="package-content">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Project Writing Only</li>
+                            <li><i class="fas fa-check"></i> Thesis Writing Only</li>
+                            <li><i class="fas fa-check"></i> Research Paper Only</li>
+                            <li><i class="fas fa-check"></i> Data Analysis Only</li>
+                            <li><i class="fas fa-check"></i> Literature Review Only</li>
+                            <li><i class="fas fa-check"></i> Plagiarism Check Reports</li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="contactService('Individual')">Get Individual Service</button>
+                    </div>
+                </div>
+
+                <!-- Complete Package -->
+                <div class="package-card featured">
+                    <div class="package-header">
+                        <div class="badge">Most Popular</div>
+                        <h3>Complete Package</h3>
+                        <p>All-inclusive academic support</p>
+                    </div>
+                    <div class="package-content">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Complete Project Development</li>
+                            <li><i class="fas fa-check"></i> Full Thesis Writing</li>
+                            <li><i class="fas fa-check"></i> Multiple Research Papers</li>
+                            <li><i class="fas fa-check"></i> Comprehensive Data Analysis</li>
+                            <li><i class="fas fa-check"></i> Complete Documentation</li>
+                            <li><i class="fas fa-check"></i> Ongoing Support</li>
+                            <li><i class="fas fa-check"></i> Plagiarism Check Reports</li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="contactService('Complete')">Get Complete Package</button>
+                    </div>
+                </div>
+
+                <!-- Custom Package -->
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Custom Package</h3>
+                        <p>Tailored to your specific needs</p>
+                    </div>
+                    <div class="package-content">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Mix of Different Services</li>
+                            <li><i class="fas fa-check"></i> Flexible Timeline</li>
+                            <li><i class="fas fa-check"></i> Personalized Approach</li>
+                            <li><i class="fas fa-check"></i> Custom Requirements</li>
+                            <li><i class="fas fa-check"></i> Negotiable Terms</li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="contactService('Custom')">Discuss Custom Package</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Our Services?</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-medal"></i>
+                    <h3>Expert Quality</h3>
+                    <p>Professional academic writing with attention to detail</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-clock"></i>
+                    <h3>Timely Delivery</h3>
+                    <p>Always meeting deadlines with quality work</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Confidential</h3>
+                    <p>Complete privacy and confidentiality guaranteed</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-search-minus"></i>
+                    <h3>Plagiarism Check</h3>
+                    <p>All work comes with comprehensive plagiarism reports</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>Ready to start your academic project? Contact us today for professional assistance.</p>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:+917081000211">+91 7081000211</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:faraazkalim9@gmail.com">faraazkalim9@gmail.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-shield-check"></i>
+                        <div>
+                            <h4>Quality Assurance</h4>
+                            <p>Plagiarism-free work guaranteed</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="service" name="service" required>
+                                <option value="">Select Service Type</option>
+                                <option value="bachelor">Bachelor's Project</option>
+                                <option value="masters">Master's Thesis</option>
+                                <option value="phd">PhD Dissertation</option>
+                                <option value="individual">Individual Service</option>
+                                <option value="complete">Complete Package</option>
+                                <option value="custom">Custom Package</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project requirements..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-graduation-cap"></i> AcademicPro Services</h3>
+                    <p>Your trusted partner for academic success. Professional services for all levels of education.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Bachelor's Projects</a></li>
+                        <li><a href="#services">Master's Thesis</a></li>
+                        <li><a href="#services">PhD Dissertations</a></li>
+                        <li><a href="#services">Research Papers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-phone"></i> +91 7081000211</p>
+                    <p><i class="fas fa-envelope"></i> faraazkalim9@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AcademicPro Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
